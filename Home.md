@@ -1,1 +1,1 @@
-Welcome to the communotey.github.io wiki!
+Welcome to the Communote wiki! I'm currently drafting a Wiki on a private page, but I assure you that a full description is coming.
