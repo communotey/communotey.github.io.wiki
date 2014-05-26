@@ -1,8 +1,12 @@
-There are a number of services that our company will be using.
+These are the services that our company is currently using.
 
 # Softwares
 
-
+* *"GitHub":https://github.com/* : _cloud version control._ temporary initial host, location for logos, layouts, user documentation.
+* *"GoDaddy":https://www.godaddy.com* : _domain._
+* *"Google Drive":https://drive.google.com/* : _online office suite._ project details, preliminary documentation, idea building, initial time tracker
+* *"HostedRedmine":https://www.hostedredmine.com* : _project planning tool._ Gantt chart, time tracking, calendar, project layout.
+* *"iWF Hosting":https://www.iwfhosting.net/* : _webhost._ hosts websites, allows installation and running of Unix Applications and commands
 
 # Mentorship
 
