@@ -4,7 +4,7 @@ This repository will be the main Communote repository. It will host the main des
 
 # Our Company
 
-We're a bunch of students who struggle trying to learn, so we're making a platform for everyone to help each other out. We are strong believers of open-source software and transparency. That's why we've written up a charter to define exactly what we will and won't do (but also so we don't go overboard with features because we are really excited about this).
+We're a bunch of students who struggle trying to learn, so we're making a platform for everyone to help each other out. We are strong believers of open-source software and transparency. That's why we've written up a [charter](https://github.com/communotey/communotey.github.io/wiki/Charter) to define exactly what we will and won't do (but also so we don't go overboard with features because we are really excited about this).
 
 # Our Name
 
