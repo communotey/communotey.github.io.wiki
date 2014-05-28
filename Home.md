@@ -14,4 +14,4 @@ Unfortunately, the Communote github, Twitter, and other handles have been taken,
 
 # Features
 
-Coming soon! We don't want to spoil anything.
+Coming soon! We don't want to spoil that much, but [here is a list of services](https://github.com/communotey/communotey.github.io/wiki/Services) we might be using..
