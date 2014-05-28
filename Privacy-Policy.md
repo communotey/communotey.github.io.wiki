@@ -1,0 +1,1 @@
+We will inform you of our privacy policy as we continue to develop and plan out our application.
