@@ -2,7 +2,7 @@
 
 On December 9th 2011, I started a small website devoted to hosting notes and tests for my fellow McMaster University peers, but it was not scalable because it required students to e-mail me files before I could upload them. Nevertheless, it has already accumulated over 300,000 page views. This summer, I decided I would completely re-build that as a collaborative learning platform.
 
-Hi my name is Kemal Ahmed, the CEO of Communote. Abhishek Mukherjee and Peter Hoang are our Co-Founders. Together, we are software engineering students and we're building a notes- and tests-sharing website for students _by students_ that will allow for easy collaboration.
+Hi my name is Kemal Ahmed, the CEO of Communote. I, Abhishek Mukherjee, and Peter Hoang are its Co-Founders. Together, we are software engineering students and we're building a notes- and tests-sharing website for students _by students_ that will allow for easy collaboration.
 
 We found out the hard way that we have different ways of learning than people who can remember everything just by sitting in class and listening, so we looked all over for ways to study that work for many people. One key aspect of learning is _knowing what to learn_. The best method we've found to do this is through collaborative course summaries.
 
