@@ -1,6 +1,10 @@
 ## Pitch
 
-We are software engineering students from McMaster University in Canada. We're making a [WCAG 2.0-compliant](http://www.w3.org/TR/WCAG20/) website that will make test- and note-collaboration easier. We'll make wiki's for each course and allow people to upload pictures of their notes in exchange for bitcoins. Please help fund our project.
+On December 9th 2011, I started a small website devoted to hosting notes and tests for my fellow McMaster University students, but it was not scalable because it required students to e-mail me files before I could upload them. So far, it has already been visited by over 30,000 users. This summer, I decided I would completely re-build that as a collaborative learning platform.
+
+Hi my name is Kemal Ahmed, the CEO of Communote. Abhishek Mukhergee and Peter Hoang are our Co-Founders. Together, we are software engineering students and we're building a notes- and tests-sharing website for students by students that will allow for easy collaboration. We have different ways of learning than most people, so we looked all over for different ways to study. One key aspect of learning that we found is _knowing what to learn_. The best way we've found is to use a collaborative platform. We're making a [WCAG 2.0-compliant](http://www.w3.org/TR/WCAG20/) website, which means accessible for people with visual impairments, that will provide wikis for each course and reward uploaders of popular files with bitcoins, similar to YouTube.
+
+We're looking for investors to help us take our idea to the next level by allowing us to hire additional developers with the help of our business incubators, Communitech and VentureLabs.
 
 ## Our Company
 
