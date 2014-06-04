@@ -1,6 +1,6 @@
 ## Pitch
 
-We are software engineering students from McMaster University in Canada. We're making a [WCAG 2.0-compliant](http://www.w3.org/TR/WCAG20/) website that will make test- and note-collaboration easier. We'll make wiki's for each course and allow people to tweet pictures of their notes in exchange for bitcoin, then present them in a way 
+We are software engineering students from McMaster University in Canada. We're making a [WCAG 2.0-compliant](http://www.w3.org/TR/WCAG20/) website that will make test- and note-collaboration easier. We'll make wiki's for each course and allow people to upload pictures of their notes in exchange for bitcoins. Please help fund our project.
 
 ## Our Company
 
