@@ -1,6 +1,6 @@
-## Introduction
+## Pitch
 
-This repository will be the main Communote repository. It will host the main descriptions of the project, as well as the front-end stuff.
+We are making a website for students by students to make notes and tests collaboration easier. We'll make wiki's for each course and allow people to upload their files with simple methods, such as tweeting a handle.
 
 ## Our Company
 
