@@ -8,7 +8,7 @@ We found out the hard way that we have different ways of learning than people wh
 
 We're making a website that will provide wikis for each course, chat services, a secure uploader for notes & tests, and relationships between files of different courses. It will also be [WCAG 2.0-compliant](http://www.w3.org/TR/WCAG20/), which means accessible for people with visual impairments.
 
-We're looking for investors to help us take our idea to the next level by allowing us to hire additional developers with the help of our business incubators, [Communitech](http://www.communitech.ca/) and [VentureLab](http://venturelab.ca/). We'll also be able to provide rewards services for uploaders of popular notes with bitcoins in a way similar to YouTube. Funding would also go towards a second server to host the files and towards hiring experts of websites for people with visual impairments.
+We're looking for investors to help us take our idea to the next level by allowing us to hire additional developers with the help of our business incubators, [Communitech](http://www.communitech.ca/) and [VentureLab](http://venturelab.ca/). We'll also be able to provide rewards services for uploaders of popular notes with bitcoins in a way similar to [YouTube](https://www.youtube.com/). Funding would also go towards a second server to host the files and towards hiring experts of websites for people with visual impairments.
 
 ## Our Company
 
