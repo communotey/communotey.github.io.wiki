@@ -1,4 +1,4 @@
-According to [Canadian legislation](http://fightspam.gc.ca/eic/site/030.nsf/eng/h_00050.html#Commercial), we have to get people to consent to be sent e-mails before we send the automated e-mail. We can have a button that says `Terms of Uploading` or something. We'll also have an e-mail sent out when the person gives consent.
+According to [Canadian legislation](http://fightspam.gc.ca/eic/site/030.nsf/eng/h_00050.html#Commercial), we have to get people to consent to be sent e-mails before we send the automated e-mail. We can have a button that says `Terms of Uploading` or something. We'll also have an e-mail sent out when the person gives consent that includes the date it was confirmed.
 
 > ## Agreement
 
