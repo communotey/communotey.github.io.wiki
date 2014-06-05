@@ -10,6 +10,10 @@ We're making a website that will provide wikis for each course, chat services, a
 
 We're looking for investors to help us take our idea to the next level by allowing us to hire additional developers with advice from our business incubators, [Communitech](http://www.communitech.ca/) and [VentureLab](http://venturelab.ca/). They will allow us to bring about our services to different mobile platforms, such as iOS and Android sooner. We'll also be able to provide rewards services for uploaders of popular notes with bitcoins in a way similar to [YouTube](https://www.youtube.com/). Funding would also go towards a second server to host the files and towards hiring experts who will help us design the website for people with visual impairments.
 
+## If someone asks what we do
+
+We're building a notes- and tests-sharing website that will reward uploaders by views and allow anyone to read without signing in, similar to YouTube.
+
 ## Our Company
 
 We're a bunch of students who struggle trying to learn, so we're making a platform for everyone to help each other out. We are strong believers of open-source software and transparency. That's why we've written up a [charter](https://github.com/communotey/communotey.github.io/wiki/Charter) to define exactly what we will and won't do (but also so we don't go overboard with features because we are really excited about this).
