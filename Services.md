@@ -1,5 +1,12 @@
 These are the services that our company is currently using.
 
+## Frameworks
+
+* [Bootstrap](http://getbootstrap.com/): Front-end Framework
+* [Joomla](http://www.joomla.org/about-joomla.html): Content Management System
+* [MongoDB](http://www.mongodb.org/): Database
+* [Tornado](http://www.tornadoweb.org/): Web framework
+
 ## Softwares
 
 * [GitHub](https://github.com/): _cloud version control._ temporary initial host, location for logos, layouts, user documentation.
