@@ -22,4 +22,4 @@ These are the services that our company is currently using.
 ## Services
 
 * [GoDaddy](https://www.godaddy.com): _domain._
-* [iWF Hosting](https://www.iwfhosting.net/): _webhost._ hosts websites, allows installation and running of Unix Applications and commands
+* [Amazon EC2](https://aws.amazon.com/ec2/): _webhost._ hosts websites, allows installation and running of Unix Applications and commands
