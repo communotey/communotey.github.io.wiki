@@ -1,4 +1,4 @@
-## Categories of Tags
+## Categories of User-inputted Tags
 
 ### Mandatory
 
@@ -14,4 +14,7 @@
 
 * Date taken (useful for lecture notes)
 * E-mail Address (retrieves [Gravatar](https://en.gravatar.com/), associates with account)
-* 
+
+## Automated tags
+
+* 1 tag of each word, sorted from highest number of occurrences to lowest (not necessary to store numeric value)
