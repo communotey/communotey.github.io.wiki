@@ -1,4 +1,4 @@
-## Categories of User-inputted Tags
+## User Tags
 
 ### Mandatory
 
