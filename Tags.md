@@ -7,6 +7,7 @@
 * Evaluation number (Test 1/2/3/etc). **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 * Year Released. **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 * Semester Released (Winter / Spring / Summer / Fall). **Dropdown**.
+
 *Note to self: make sure you think about how other schools separate their semesters*
 
 ### Optional
