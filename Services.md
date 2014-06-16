@@ -2,6 +2,7 @@ These are the services that our company is currently using.
 
 ## API's
 
+* [AddThis](http://support.addthis.com/customer/portal/articles/381262-api-and-sdk-overview#.U59Q-0elY9w): Social Sharing
 * [Coin Widget](http://coinwidget.com/): Bitcoin donations
 * [Disqus](http://disqus.com/): Commenting
 * [Dogets](http://www.dogets.com/): Dogecoin donations
