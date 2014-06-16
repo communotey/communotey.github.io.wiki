@@ -1,5 +1,17 @@
 These are the services that our company is currently using.
 
+## API's
+
+* [Coin Widget](http://coinwidget.com/): Bitcoin donations
+* [Dogets](http://www.dogets.com/): Dogecoin donations
+* [Etherpad](http://etherpad.org/): Wiki / note editing
+* [Flattr](https://flattr.com/): Content-creator microdonations
+* [Gravatar](https://en.gravatar.com/): Creator avatars
+* [Jasper](https://jasperproject.github.io/): Voice Search
+* [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
+* [Stripe](https://stripe.com/ca): Money donations
+* [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
+
 ## Frameworks
 
 * [Bootstrap](http://getbootstrap.com/): Front-end Framework
