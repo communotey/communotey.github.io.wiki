@@ -11,6 +11,7 @@ These are the services that our company is currently using.
 * [Flattr](https://flattr.com/): Content-creator microdonations
 * [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads
 * [Google Custom Search](https://developers.google.com/custom-search/): Search, maybe voice recognition, too
+* [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers
 * [Gravatar](https://en.gravatar.com/): Creator avatars
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
 * [Stripe](https://stripe.com/ca): Money donations
