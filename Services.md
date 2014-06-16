@@ -6,6 +6,8 @@ These are the services that our company is currently using.
 * [Dogets](http://www.dogets.com/): Dogecoin donations
 * [Etherpad](http://etherpad.org/): Wiki / note editing
 * [Flattr](https://flattr.com/): Content-creator microdonations
+* Google AdSense
+* Google Custom Search
 * [Gravatar](https://en.gravatar.com/): Creator avatars
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
 * [Stripe](https://stripe.com/ca): Money donations
