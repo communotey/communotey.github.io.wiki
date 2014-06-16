@@ -15,6 +15,7 @@ These are the services that our company is currently using.
 * [Stripe](https://stripe.com/ca): Money donations
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
 * [Twitter](https://dev.twitter.com/): Uploading
+* [Wayback Machine](https://archive.org/help/wayback_api.php): back-ups of files
 
 ## Frameworks
 
