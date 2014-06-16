@@ -24,6 +24,7 @@ These are the services that our company is currently using.
 * [GitHub](https://github.com/): _cloud version control._ temporary initial host, location for logos, layouts, user documentation.
 * [Google Drive](https://drive.google.com/): _online office suite._ project details, preliminary documentation, idea building, initial time tracker
 * [Hosted Redmine](https://www.hostedredmine.com): _project planning tool._ Gantt chart, time tracking, calendar, project layout.
+* [Trello](https://trello.com): Task Management
 
 ## Mentorship
 
@@ -34,5 +35,9 @@ These are the services that our company is currently using.
 
 ## Services
 
-* [GoDaddy](https://www.godaddy.com): _domain._
 * [Amazon EC2](https://aws.amazon.com/ec2/): _webhost._ hosts websites, dedicated hosting, free tier for one year
+* [GoDaddy](https://www.godaddy.com): _domain._
+
+## Others
+
+* [NotFound](http://notfound.org/): 404 pages that spread awareness of missing children
