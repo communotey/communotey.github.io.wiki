@@ -3,15 +3,18 @@ These are the services that our company is currently using.
 ## API's
 
 * [Coin Widget](http://coinwidget.com/): Bitcoin donations
+* [Disqus](http://disqus.com/): Commenting
 * [Dogets](http://www.dogets.com/): Dogecoin donations
 * [Etherpad](http://etherpad.org/): Wiki / note editing
+* [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in
 * [Flattr](https://flattr.com/): Content-creator microdonations
-* Google AdSense
-* Google Custom Search
+* [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads
+* [Google Custom Search](https://developers.google.com/custom-search/): Search, maybe voice recognition, too
 * [Gravatar](https://en.gravatar.com/): Creator avatars
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
 * [Stripe](https://stripe.com/ca): Money donations
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
+* [Twitter](https://dev.twitter.com/): Uploading
 
 ## Frameworks
 
