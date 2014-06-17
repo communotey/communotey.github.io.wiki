@@ -20,7 +20,7 @@ We're a bunch of students who struggle trying to learn, so we're making a platfo
 
 ## Our Name
 
-Our name, _Communote_, comes from the word "community" because our website is a place where users can come together and do just that-be a place where people can come together and share educational files.
+Our name, _Communote_, comes from the words "community" and "note" because our website is a community where users can come together and do just that-be a place where people can come together and share notes and other educational files.
 
 Unfortunately, the Communote github, Twitter, and other handles have been taken, so we will be "communotey" on these handles.
 
