@@ -10,13 +10,13 @@ These are the services that our company is currently using.
 * [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in (_Javascript SDK_)
 * [Flattr](http://developers.flattr.net/api/): Content-creator microdonations (_REST API_)
 * [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads (_Javascript API_)
-* [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers
-* [Gravatar](https://en.gravatar.com/): Creator avatars
+* [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
+* [Gravatar](https://en.gravatar.com/site/implement/): Creator avatars (_JSON, PHP, XML, or Javascript API_)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
-* [Stripe](https://stripe.com/ca): Money donations
+* [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
-* [Twitter](https://dev.twitter.com/): Uploading
-* [Wayback Machine](https://archive.org/help/wayback_api.php): back-ups of files
+* [Twitter](https://dev.twitter.com/docs/api): Uploading (_REST API_)
+* [Wayback Machine](https://archive.org/help/wayback_api.php): back-ups of files (_JSON API_)
 
 ## Frameworks
 
