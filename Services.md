@@ -2,15 +2,14 @@ These are the services that our company is currently using.
 
 ## API's
 
-* [AddThis](http://support.addthis.com/customer/portal/articles/381262-api-and-sdk-overview#.U59Q-0elY9w): Social Sharing
-* [Coin Widget](http://coinwidget.com/): Bitcoin donations
-* [Disqus](http://disqus.com/): Commenting
-* [Dogets](http://www.dogets.com/): Dogecoin donations
-* [Etherpad](http://etherpad.org/): Wiki / note editing
-* [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in
-* [Flattr](https://flattr.com/): Content-creator microdonations
-* [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads
-* [Google Custom Search](https://developers.google.com/custom-search/): Search, maybe voice recognition, too
+* [AddThis](http://support.addthis.com/customer/portal/articles/381262-api-and-sdk-overview#.U59Q-0elY9w): Social Sharing (_Javascript API_)
+* [Coin Widget](http://coinwidget.com/): Bitcoin donations (_Javascript API_)
+* [Disqus](https://disqus.com/api/docs/requests/): Commenting (_Javascript API_)
+* [Dogets](http://www.dogets.com/): Dogecoin donations (_Javascript API_)
+* [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
+* [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in (_Javascript SDK_)
+* [Flattr](http://developers.flattr.net/api/): Content-creator microdonations (_REST API_)
+* [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads (_Javascript API_)
 * [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers
 * [Gravatar](https://en.gravatar.com/): Creator avatars
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown
