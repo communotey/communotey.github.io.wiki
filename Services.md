@@ -12,6 +12,7 @@ These are the services that our company is currently using.
 * [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads (_Javascript API_)
 * [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
 * [Gravatar](https://en.gravatar.com/site/implement/): Creator avatars (_JSON, PHP, XML, or Javascript API_)
+* [IRCCloud](https://github.com/irccloud/irccloud-tools/wiki/API-Overview): Chat (_JSON_)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
