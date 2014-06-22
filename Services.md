@@ -21,7 +21,7 @@ These are the services that our company is currently using.
 
 ## Frameworks
 
-* [Bootstrap](http://getbootstrap.com/): Front-end Framework
+* [Bootstrap](http://getbootstrap.com/): Front-end Framework for static pages
 * [Joomla](http://www.joomla.org/about-joomla.html): Content Management System
 * [MongoDB](http://www.mongodb.org/): Database
 * [Tornado](http://www.tornadoweb.org/): Web framework
