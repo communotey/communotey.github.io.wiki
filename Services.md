@@ -46,6 +46,7 @@ These are the services that our company is currently using.
 
 * [Amazon EC2](https://aws.amazon.com/ec2/): _webhost._ hosts websites, dedicated hosting, free tier for one year
 * [GoDaddy](https://www.godaddy.com): _domain._
+* [MongoHQ](https://www.mongohq.com/): _database._ hosts user info, meta data
 
 ## Others
 
