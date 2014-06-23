@@ -29,6 +29,7 @@ These are the services that our company is currently using.
 
 ## Softwares
 
+* [Bitbucket](https://bitbucket.org/): _cloud version control._ private code, CSS, server stuff
 * [GitHub](https://github.com/): _cloud version control._ temporary initial host, location for logos, layouts, user documentation.
 * [Google Drive](https://drive.google.com/): _online office suite._ project details, preliminary documentation, idea building, initial time tracker
 * [Hosted Redmine](https://www.hostedredmine.com): _project planning tool._ Gantt chart, time tracking, calendar, project layout.
