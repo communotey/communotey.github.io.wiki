@@ -6,6 +6,7 @@ These are the services that our company is currently using.
 * [Coin Widget](http://coinwidget.com/): Bitcoin donations (_Javascript API_)
 * [Disqus](https://disqus.com/api/docs/requests/): Commenting (_Javascript API_)
 * [Dogets](http://www.dogets.com/): Dogecoin donations (_Javascript API_)
+* [Dropbox](https://www.dropbox.com/developers/dropins/chooser/js): getting files (_Javascript_)
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
 * [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in (_Javascript SDK_)
 * [Flattr](http://developers.flattr.net/api/): Content-creator microdonations (_REST API_)
