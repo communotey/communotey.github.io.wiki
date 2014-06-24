@@ -9,6 +9,7 @@ These are the services that our company is currently using.
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
 * [Facebook](https://developers.facebook.com/docs/facebook-login/login-flow-for-web/v2.0): logging in (_Javascript SDK_)
 * [Flattr](http://developers.flattr.net/api/): Content-creator microdonations (_REST API_)
+* [Github](https://developer.github.com/v3/#json-p-callbacks): Retrieving GitHub Docs ([this could be useful](http://www.jamesward.com/2012/06/15/dynamically-rendering-github-files-in-web-pages)) (_JSON_)
 * [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads (_Javascript API_)
 * [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
 * [Gravatar](https://en.gravatar.com/site/implement/): Creator avatars (_JSON, PHP, XML, or Javascript API_)
