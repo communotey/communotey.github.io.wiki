@@ -15,6 +15,7 @@ These are the services that our company is currently using.
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
+* [PDF.js](https://mozilla.github.io/pdf.js/api/): embedding PDFs (_Javascript_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
 * [Twitter](https://dev.twitter.com/docs/api): Uploading (_REST API_)
