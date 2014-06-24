@@ -19,6 +19,7 @@ These are the services that our company is currently using.
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
 * [Twitter](https://dev.twitter.com/docs/api): Uploading (_REST API_)
+* [Viewer.js](http://viewerjs.org/instructions/): embedding docs (_Javascript_)
 * [Wayback Machine](https://archive.org/help/wayback_api.php): back-ups of files (_JSON API_)
 
 ## Frameworks
