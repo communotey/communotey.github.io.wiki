@@ -16,6 +16,7 @@ These are the services that our company is currently using.
 * [Gravatar](https://en.gravatar.com/site/implement/): Creator avatars (_JSON, PHP, XML, or Javascript API_)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
+* [MongoHQ](http://support.mongohq.com/mongohq-api/introduction.html): update database (_JSON_)
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [PDF.js](https://mozilla.github.io/pdf.js/api/): embedding PDFs (_Javascript_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
