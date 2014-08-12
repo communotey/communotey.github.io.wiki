@@ -17,6 +17,7 @@ These are the services that our company is currently using.
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [MongoHQ](http://support.mongohq.com/mongohq-api/introduction.html): update database (_JSON_)
 * OATH:
+** Dropbox
 ** Facebook
 ** Github
 ** Google
