@@ -12,7 +12,6 @@ These are the services that our company is currently using.
 * [Github](https://developer.github.com/v3/#json-p-callbacks): Retrieving GitHub Docs ([this could be useful](http://www.jamesward.com/2012/06/15/dynamically-rendering-github-files-in-web-pages)) (_JSON_)
 * [Google AdSense](http://www.thesitewizard.com/revenue/google-adsense.shtml): Ads (_Javascript API_)
 * [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
-* [Gravatar](https://en.gravatar.com/site/implement/): Creator avatars (_JSON, PHP, XML, or Javascript API_)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [MongoHQ](http://support.mongohq.com/mongohq-api/introduction.html): update database (_JSON_)
