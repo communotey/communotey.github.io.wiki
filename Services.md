@@ -17,10 +17,10 @@ These are the services that our company is currently using.
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [MongoHQ](http://support.mongohq.com/mongohq-api/introduction.html): update database (_JSON_)
 * OATH:
-* * Facebook
-* * Github
-* * Google
-* * Twitter
+** Facebook
+** Github
+** Google
+** Twitter
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
