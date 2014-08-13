@@ -18,7 +18,7 @@ These are the services that our company is currently using.
   * Facebook: Authentication, sharing
   * Github: Authentication, grabbing files
   * Google: Authentication, [grabbing files](https://developers.google.com/drive/)
-  * Twitter: Authentication, grabbing tweeted pictures
+  * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), grabbing tweeted pictures
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
