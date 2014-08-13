@@ -15,8 +15,8 @@ These are the services that our company is currently using.
 * [MongoHQ](http://support.mongohq.com/mongohq-api/introduction.html): update database (_JSON_)
 * OATH:
   * Dropbox: Grabbing files
-  * Facebook: Authentication, sharing
-  * Github: Authentication, grabbing files
+  * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
+  * Github: [Authentication](https://developer.github.com/v3/oauth/), grabbing files
   * Google: Authentication, [grabbing files](https://developers.google.com/drive/)
   * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), grabbing tweeted pictures
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
