@@ -11,4 +11,4 @@ According to [Canadian legislation](http://fightspam.gc.ca/eic/site/030.nsf/eng/
 > We won't sign you up for any annoying newsletters or anything. Don't worry :P
 > If we need to change this agreement at any point, we'll ask you to confirm everything all over again
 
-![Noo](http://www.cloudways.com/blog/wp-content/uploads/spam.gif)
+[Noo](http://www.cloudways.com/blog/wp-content/uploads/spam.gif)
