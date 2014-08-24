@@ -3,7 +3,6 @@ These are the services that our company is currently using.
 ## API's
 
 * [Coin Widget](http://coinwidget.com/): Bitcoin donations (_Javascript API_)
-* [Disqus](https://disqus.com/api/docs/requests/): Commenting (_Javascript API_)
 * [Dropbox](https://www.dropbox.com/developers/dropins/chooser/js): getting files (_Javascript_)
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
 * [Flattr](http://developers.flattr.net/api/): Content-creator microdonations (_REST API_)
@@ -11,6 +10,7 @@ These are the services that our company is currently using.
 * [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
+* [Livefyre](http://answers.livefyre.com/developers/api-reference/): Commenting
 * [MongoHQ](https://docs.compose.io/getting-started/compose.html): update database (_JSON_)
 * OATH:
   * Dropbox: Grabbing files
