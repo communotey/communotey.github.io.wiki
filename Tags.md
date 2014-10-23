@@ -25,7 +25,7 @@
 
 ## Group tags
 
-*Tags set by the group moderator*
+*Tags set by the group moderator that automatically show up when you upload a file in a group*
 
 * Semester names: each school has its own way of separating courses
 * School / genre name
