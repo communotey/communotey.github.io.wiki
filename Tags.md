@@ -28,3 +28,4 @@
 *Tags set by the group moderator*
 
 * Semester names: each school has its own way of separating courses
+* School / genre name
