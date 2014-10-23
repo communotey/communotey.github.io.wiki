@@ -10,8 +10,6 @@
 * Year Released. **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 * Semester Released. **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 
-*Note to self: make sure you think about how other schools separate their semesters*
-
 ### Optional
 
 * Date taken (useful for lecture notes)
@@ -24,3 +22,9 @@
 
 * 1 tag of each word, sorted from highest number of occurrences to lowest (not necessary to store numeric value)
 * Already stored course names (if the user selected a course that already exists)
+
+## Group tags
+
+**Tags set by the group moderator**
+
+* Semester names: each school has its own way of separating courses
