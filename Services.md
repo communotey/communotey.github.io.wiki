@@ -4,8 +4,6 @@ These are the services that our company is currently using.
 
 * [Dropbox](https://www.dropbox.com/developers/dropins/chooser/js): getting files (_Javascript_)
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
-* [Github](https://developer.github.com/v3/#json-p-callbacks): Retrieving GitHub Docs ([this could be useful](http://www.jamesward.com/2012/06/15/dynamically-rendering-github-files-in-web-pages)) (_JSON_)
-* [Google Docs](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files): Retrieve files from content-makers (_OAuth_ & _JSON_ API)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [Livefyre](http://answers.livefyre.com/developers/api-reference/): Commenting
@@ -14,7 +12,7 @@ These are the services that our company is currently using.
   * Dropbox: Grabbing files
   * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
   * Github: [Authentication](https://developer.github.com/v3/oauth/), [grabbing files](https://developer.github.com/v3/#json-p-callbacks)
-  * Google: Authentication, [grabbing files](https://developers.google.com/drive/)
+  * Google: Authentication, [grabbing files](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files)
   * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), grabbing tweeted pictures
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
