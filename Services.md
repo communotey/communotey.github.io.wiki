@@ -11,7 +11,7 @@ These are the services that our company is currently using.
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [Livefyre](http://answers.livefyre.com/developers/api-reference/): Commenting
 * [MongoHQ](https://docs.compose.io/getting-started/compose.html): update database (_JSON_)
-* OATH:
+* OAUTH:
   * Dropbox: Grabbing files
   * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
   * Github: [Authentication](https://developer.github.com/v3/oauth/), grabbing files
