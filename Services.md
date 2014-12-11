@@ -13,7 +13,7 @@ These are the services that our company is currently using.
 * OAUTH:
   * Dropbox: Grabbing files
   * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
-  * Github: [Authentication](https://developer.github.com/v3/oauth/), grabbing files
+  * Github: [Authentication](https://developer.github.com/v3/oauth/), [grabbing files](https://developer.github.com/v3/#json-p-callbacks)
   * Google: Authentication, [grabbing files](https://developers.google.com/drive/)
   * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), grabbing tweeted pictures
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
