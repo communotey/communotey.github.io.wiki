@@ -12,7 +12,7 @@ These are the services that our company is currently using.
   * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
   * Github: [Authentication](https://developer.github.com/v3/oauth/), [grabbing files](https://developer.github.com/v3/#json-p-callbacks)
   * Google: Authentication, [grabbing files](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files)
-  * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), grabbing tweeted pictures
+  * Twitter: [Authentication](https://dev.twitter.com/docs/auth/oauth), [grabbing tweeted pictures](https://dev.twitter.com/overview/api/entities-in-twitter-objects#media)
 * [Open Web Analytics](http://www.openwebanalytics.com/): Analytics (_Plug-in_)
 * [Stripe](https://stripe.com/docs/api): Money donations (_REST API_)
 * [Sweet Captcha](http://sweetcaptcha.com/faq): Captcha (already figured out, though)
