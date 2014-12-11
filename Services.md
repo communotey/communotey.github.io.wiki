@@ -2,14 +2,13 @@ These are the services that our company is currently using.
 
 ## API's
 
-* [Dropbox](https://www.dropbox.com/developers/dropins/chooser/js): getting files (_Javascript_)
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
 * [Jekyll](http://jekyllrb.com/): Convert the etherpads into html by treating them like markdown, LaTeX support (_Plug-in_)
 * [Kiwi](https://kiwiirc.com/docs/scripting/api): chat (_Javascript_)
 * [Livefyre](http://answers.livefyre.com/developers/api-reference/): Commenting
 * [MongoHQ](https://docs.compose.io/getting-started/compose.html): update database (_JSON_)
 * OAUTH:
-  * Dropbox: Grabbing files
+  * Dropbox: [Grabbing files](https://www.dropbox.com/developers/dropins/chooser/js)
   * Facebook: [Authentication](https://developers.facebook.com/docs/reference/dialogs/oauth)
   * Github: [Authentication](https://developer.github.com/v3/oauth/), [grabbing files](https://developer.github.com/v3/#json-p-callbacks)
   * Google: Authentication, [grabbing files](https://developers.google.com/google-apps/documents-list/#downloading_documents_and_files)
