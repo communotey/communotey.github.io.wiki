@@ -2,7 +2,6 @@ These are the services that our company is currently using.
 
 ## API's
 
-* [Coin Widget](http://coinwidget.com/): Bitcoin donations (_Javascript API_)
 * [Dropbox](https://www.dropbox.com/developers/dropins/chooser/js): getting files (_Javascript_)
 * [Etherpad](http://etherpad.org/doc/v1.3.0/): Wiki / note editing (_Plug-in_)
 * [Github](https://developer.github.com/v3/#json-p-callbacks): Retrieving GitHub Docs ([this could be useful](http://www.jamesward.com/2012/06/15/dynamically-rendering-github-files-in-web-pages)) (_JSON_)
