@@ -1,1 +1,0 @@
-This document will identify the way people will get money when they upload content
