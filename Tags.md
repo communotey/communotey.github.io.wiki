@@ -13,7 +13,6 @@
 ### Optional
 
 * Date taken (useful for lecture notes)
-* E-mail Address (retrieves [Gravatar](https://en.gravatar.com/), associates with account)
 * Alternate Course Names
 * Professor
 * Textbook Used
