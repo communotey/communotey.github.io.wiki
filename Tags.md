@@ -13,7 +13,7 @@ File Tags
     * If school, only display {Cheatsheet, Exam, Note, Quiz, Scientific Paper, Test, Textbook}
         * Else, only display {Article, Image Gallery, Novel, Picture Book, Poem/Lyrics, Scientific Paper, Script, Short Story, Textbook}
     * If {Exam, Quiz, Test, Textbook}, is it a solution? *Checkbox*.
-* Chapter / Volume / Evaluation number (**if quiz, test, exam**) (e.g. Test 1/2/3/etc). *[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)*.
+* Chapter / Volume / Evaluation number (**if quiz, test**) (e.g. Test 1/2/3/etc). *[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)*.
 * **Year Released**. *Incrementing Input*.
 * Semester Released (**if institution / school**). *Incrementing Input*.
 * Version.
