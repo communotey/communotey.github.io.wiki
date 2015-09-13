@@ -2,17 +2,20 @@
 
 ### Mandatory
 
-* School. **Search** *or* **Type New**.
-* Course Code. **Search** *or* **Type New**.
-* Type of Material (Test / Quiz / Note / etc ). **Dropdown**.
-    *  If evaluation, is it a solution? **Checkbox**.
-* Evaluation number (Test 1/2/3/etc). **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
+* Institution/School. **Search**, **Type New**, or leave blank if not uploading to institution.
+* Community/course code/genre. **Search** *or* **Type New**.
+* Type of Material. **Dropdown**.
+    * If school, only display {Cheatsheet, Note, Quiz, Scientific Paper, Test, Textbook}
+        * Else, only display {Article, Image Gallery, Novel, Picture Book, Poem/Lyrics, Scientific Paper, Script, Short Story, Textbook}
+    * If evaluation, is it a solution? **Checkbox**.
+* Chapter / Volume / Evaluation number (Test 1/2/3/etc). **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 * Year Released. **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
 * Semester Released. **[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)**.
+* Version
 
 ### Optional
 
-* Date taken (useful for lecture notes)
+* Date created (useful for lecture notes) {YYYY, MM, DD}
 * Alternate Course Names
 * Professor
 * Textbook Used
