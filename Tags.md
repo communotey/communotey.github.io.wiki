@@ -8,7 +8,7 @@ User Tags
 * **Type of Material**. *Dropdown*.
     * If school, only display {Cheatsheet, Note, Quiz, Scientific Paper, Test, Textbook}
         * Else, only display {Article, Image Gallery, Novel, Picture Book, Poem/Lyrics, Scientific Paper, Script, Short Story, Textbook}
-    * If evaluation, is it a solution? **Checkbox**.
+    * If evaluation, is it a solution? *Checkbox*.
 * Chapter / Volume / Evaluation number (Test 1/2/3/etc). *[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)*.
 * **Year Released**. *[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)*.
 * Semester Released (**if institution / school**). *[Incrementing Input](http://www.htmlgoodies.com/html5/tutorials/whats-new-in-html5-forms-handling-numeric-inputs-using-the-number-and-range-input-types.html)*.
