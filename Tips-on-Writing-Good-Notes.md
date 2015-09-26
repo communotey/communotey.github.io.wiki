@@ -1,0 +1,36 @@
+Before class
+------------
+
+* Make a note template
+    * Date
+* Make sure your computer is charged and have pens and paper ready in case you run out / need it for something after
+* Set up hotkeys for common symbols OR purchase [MathType](http://www.dessci.com/en/products/mathtype/)
+    * [Suggested hotkey placements](http://www.wiwi.uni-wuerzburg.de/fileadmin/12010030/user_upload/Dokumente/MathType-Shortcuts.pdf) (replace CTRL with ALT)
+    * [How to customize keyboard shortcuts in Word](https://support.office.com/en-au/article/Customize-keyboard-shortcuts-9a92343e-a781-4d5a-92f1-0f32e3ba5b4d)
+    * If you purchased MathType, start learning the hotkeys by using it to write up assignments. Hotkeys will be at the bottom of the window when you hover over a command.
+* Get an electronic version of the textbook to follow along with in class (Why remake diagrams when you can just copy and modify the ones your book has provided?)
+
+During Class
+------------
+
+* Make headers
+* Decide on a standard on how you're going to convert the text your teacher writes to an understandable electronic format that is still as fast to do as writing. If you can't, e-mail us and we'll try to help you. Alternatively, you can always write out your notes and scan them.
+* Write down every term and unit that the teacher uses
+* If you don't understand something or completely get something, colour it red
+
+After Class
+-----------
+
+* Go to/e-mail your teacher OR refer to your textbook and fill in the gaps in your notes
+* Make a single cumulative note for your course and add the stuff you learned to it in your own words
+    * Use headers for each section
+    * Link to different parts of the document instead of saying the same things multiple times ([how to do this](http://www.techrepublic.com/article/how-to-create-and-use-word-bookmarks-to-navigate-a-long-document/))
+    * Add to it / use it when you're working on assignments
+    * Try and make it easy to traverse.
+    * reduce redundant explanations
+    * Decide on a standard on how you're going to write everything. The recommended standard is to have a note that is definitions oriented. For every single term and variable your teachers use, make sure you have it in your document. We prefer if you write your definitions like this:
+
+**Name of Term (Abbreviation)** [unit]: this is where you put a short explanation of the term
+
+* if there is a lot to say about the term, put it in bullets
+* A.K.A. other names of term
