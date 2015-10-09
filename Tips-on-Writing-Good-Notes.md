@@ -40,11 +40,17 @@ After Class
 Formatting, Wording, Punctuation
 ================================
 
+Grammar tips:
+
+* [How to use a semicolon](http://theoatmeal.com/comics/semicolon)
+    * Also, the part after a semicolon is not a new sentence, so don't capitalize it
+
 For lists:
 
 * Only put numbers if order is important or you expect people to be responding to each point separately
 * Only separate your points by a single line. No need to double space
 * Either use `1.` or `1)` to denote each point and be consistent
+* Put a space between your delimiter and whatever you are typing regardless of if you are using `* stars`, `- dashes`, or whatever else you are usin
 
 Additional Hints:
 
