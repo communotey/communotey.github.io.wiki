@@ -34,3 +34,20 @@ After Class
 
 * if there is a lot to say about the term, put it in bullets
 * A.K.A. other names of term
+
+-----------
+
+Formatting, Wording, Punctuation
+================================
+
+For lists:
+
+* Only put numbers if order is important or you expect people to be responding to each point separately
+* Only separate your points by a single line. No need to double space
+* Either use `1.` or `1)` to denote each point and be consistent
+
+Additional Hints:
+
+* Don't use `...` unless you're confused about something, something needs to be continued, or if you're hiding part of a quotation.
+    * e.g. "I don't think we need to know this..."
+    * P.S. Only use 3 periods "...no more, no less. Three shall be the number thou shalt count, and the number of the counting shall be three..." ([Wikipedia](https://en.wikipedia.org/wiki/Rabbit_of_Caerbannog#Holy_Hand_Grenade_of_Antioch))
