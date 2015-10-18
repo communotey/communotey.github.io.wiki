@@ -50,10 +50,11 @@ For lists:
 * Only put numbers if order is important or you expect people to be responding to each point separately
 * Only separate your points by a single line. No need to double space
 * Either use `1.` or `1)` to denote each point and be consistent
-* Put a space between your delimiter and whatever you are typing regardless of if you are using `* stars`, `- dashes`, or whatever else you are usin
+* Put a space between your delimiter and whatever you are typing regardless of if you are using `* stars`, `- dashes`, or whatever else you are using
 
 Additional Hints:
 
 * Don't use `...` unless you're confused about something, something needs to be continued, or if you're hiding part of a quotation.
     * e.g. "I don't think we need to know this..."
     * P.S. Only use 3 periods "...no more, no less. Three shall be the number thou shalt count, and the number of the counting shall be three..." ([Wikipedia](https://en.wikipedia.org/wiki/Rabbit_of_Caerbannog#Holy_Hand_Grenade_of_Antioch))
+* If you have a number of terms that you're about to introduce with descriptions more than a couple lines, don't just put them within a list. Make a list of the terms without descriptions and make a new subheading below the list for each term, in order. Put the respective descriptions below each term and link each item in the list to the appropriate subheading.
