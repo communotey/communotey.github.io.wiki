@@ -60,3 +60,5 @@ Additional Hints:
 * If you have a number of terms that you're about to introduce with descriptions more than a couple lines, don't just put them within a list. Make a list of the terms without descriptions and make a new subheading below the list for each term, in order. Put the respective descriptions below each term and link each item in the list to the appropriate subheading.
 * brackets mean that you're denoting a side-thought, not an alternative explanation to something. Use "i.e." and separate with commas
 * don't use "quotations" to highlight a word. Use <u>underline</u>
+* Use a large arrow (a => b) to denote flow in a question from a to b
+* Use a small arrow (def -> symbol) to denote assignment of a word or definition to a symbol, variable, or word
