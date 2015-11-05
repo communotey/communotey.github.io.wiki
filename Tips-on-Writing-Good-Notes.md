@@ -59,6 +59,10 @@ Additional Hints:
     * P.S. Only use 3 periods "...no more, no less. Three shall be the number thou shalt count, and the number of the counting shall be three..." ([Wikipedia](https://en.wikipedia.org/wiki/Rabbit_of_Caerbannog#Holy_Hand_Grenade_of_Antioch))
 * If you have a number of terms that you're about to introduce with descriptions more than a couple lines, don't just put them within a list. Make a list of the terms without descriptions and make a new subheading below the list for each term, in order. Put the respective descriptions below each term and link each item in the list to the appropriate subheading.
 * brackets mean that you're denoting a side-thought, not an alternative explanation to something. Use "i.e." and separate with commas
-* don't use "quotations" to highlight a word. Use <u>underline</u>
+* don't use "quotations" to highlight a word:
+    * Use <u>underline</u> if you only want to make it stand out
+    * If you are emphasizing a word, use *italics* or ALL-CAPS
+        * e.g. "Trees ALWAYS fall when they are cut"
+    * Use **bold** if it is a definition.
 * Use a large arrow (a => b) to denote flow in a question from a to b
 * Use a small arrow (def -> symbol) to denote assignment of a word or definition to a symbol, variable, or word
