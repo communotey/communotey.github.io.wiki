@@ -30,10 +30,12 @@ After Class
     * reduce redundant explanations
     * Decide on a standard on how you're going to write everything. The recommended standard is to have a note that is definitions oriented. For every single term and variable your teachers use, make sure you have it in your document. We prefer if you write your definitions like this:
 
-**Name of Term (Abbreviation)** [unit]: this is where you put a short explanation of the term
+**Name of Term (Acronym)** [unit]: this is where you put a short explanation of the term.
 
 * if there is a lot to say about the term, put it in bullets
-* A.K.A. other names of term
+* The first time you use an abbreviation, write out the full expansion and capitalize every letter represented in the acronym. Follow that by the abbreviation in brackets
+* e.g. Also Known As (AKA): alternative names of a term
+* A.K.A. alias, nickname, pseudonym
 
 -----------
 
