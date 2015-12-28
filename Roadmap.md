@@ -1,0 +1,9 @@
+- [x] domain name
+- [ ] CloudFlare
+- [ ] dynamic pages
+- [ ] npm front end
+    - [ ] gulp
+    - [ ] browserify
+    - [ ] react
+- [ ] CouchBase
+- [ ] Hosting
