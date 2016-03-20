@@ -2,7 +2,7 @@
 
 On December 9th 2011, I started a small website devoted to hosting notes and tests for my fellow McMaster University peers, but it wasn't scalable because it required students to e-mail me files before I could upload them. Nevertheless, it has already accumulated over 300,000 page views. This summer, I decided I would completely re-build that as a collaborative learning platform.
 
-Hi! I am Kemal Ahmed, the CEO of Communote. Abhishek Mukherjee and I are its Co-Founders. Together, we, software engineering students, are building a notes- and tests-sharing website for students _by students_ that will form the perfect educational community. We are currently being advised by our business incubators, [Communitech](http://www.communitech.ca/) and [VentureLab](http://venturelab.ca/).
+Hi! I am Kemal Ahmed, the CEO of Communote.  At communote we are, software engineering students, building a notes- and tests-sharing website for students _by students_ that will form the perfect educational community. We are currently being advised by our business incubators, [Communitech](http://www.communitech.ca/) and [VentureLab](http://venturelab.ca/).
 
 From our experiences, we found out the hard way that we have different ways of learning than people who can remember everything they hear in lectures, so we looked for ways to study that work for a large portion of people. One key aspect of learning that we discovered is _knowing what to learn_. The best method we have found to do this is through collaborative, all-encompassing course summaries.
 
