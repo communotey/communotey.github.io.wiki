@@ -1,10 +1,10 @@
 - [x] domain name
-- [ ] CloudFlare
-- [ ] dynamic pages
+- [x] CloudFlare
+- [x] dynamic pages
 - [ ] npm front end
     - [ ] gulp
     - [ ] browserify
     - [ ] react
-- [ ] CouchBase
+- [x] CouchBase
 - [ ] Hosting
 - [ ] Integrate with unplag
